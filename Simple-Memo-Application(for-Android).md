@@ -18,11 +18,11 @@ Week 1
 
 Week 2
 - Continue Android studying
-- Making main java code
+- Making XML code
 
 Week 3
 - Continue Android studying
-- Making XML code
+- Making java code
 - Modifying overall code
 
 Week 4
